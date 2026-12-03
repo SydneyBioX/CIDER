@@ -342,6 +342,8 @@ def select_with_cycle(
     selected = []
     seen = set()
     for pos in order:
+        if not np.isfinite(score[pos]):
+            break
         smi = pool[int(pos)]["smiles"]
         if smi in seen:
             continue
@@ -349,4 +351,6 @@ def select_with_cycle(
         seen.add(smi)
         if len(selected) >= args.keep:
             break
+    if not selected:
+        raise ValueError("No candidates passed selection criteria.")
     return selected
