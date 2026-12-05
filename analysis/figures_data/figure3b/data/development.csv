@@ -1,0 +1,26 @@
+mode,stage,metric,value
+Exploratory,Base,mean_reverse_pearson,0.1947298641071029
+Exploratory,+Cycle,mean_reverse_pearson,0.363878490802108
+Exploratory,+Quality,mean_reverse_pearson,0.2588959672548299
+Exploratory,Pool 256,mean_reverse_pearson,0.3235202790829135
+Exploratory,Pool 512,mean_reverse_pearson,0.3586644460383468
+Exploratory,Base,mean_cycle_score,1.0770398937456775
+Exploratory,+Cycle,mean_cycle_score,0.9445201130292844
+Exploratory,+Quality,mean_cycle_score,1.0327150833036285
+Exploratory,Pool 256,mean_cycle_score,0.985955399199156
+Exploratory,Pool 512,mean_cycle_score,0.9597257519781124
+Exploratory,Base,mean_qed,0.8684085709940037
+Exploratory,+Cycle,mean_qed,0.7873449340645355
+Exploratory,+Quality,mean_qed,0.8522717764740358
+Exploratory,Pool 256,mean_qed,0.8551583669946186
+Exploratory,Pool 512,mean_qed,0.8564498888751948
+Exploratory,Base,mean_sas,3.606241931162109
+Exploratory,+Cycle,mean_sas,4.195775858171422
+Exploratory,+Quality,mean_sas,3.769431305117741
+Exploratory,Pool 256,mean_sas,3.745734689792296
+Exploratory,Pool 512,mean_sas,3.711186839315344
+Exploratory,Base,scaffold_novelty,0.85546875
+Exploratory,+Cycle,scaffold_novelty,0.89453125
+Exploratory,+Quality,scaffold_novelty,0.86328125
+Exploratory,Pool 256,scaffold_novelty,0.890625
+Exploratory,Pool 512,scaffold_novelty,0.87890625

@@ -1,0 +1,16 @@
+mode,stage,metric,value
+Conservative,Base,mean_reverse_pearson,0.3410375822904825
+Conservative,+Cycle,mean_reverse_pearson,0.4744239633655525
+Conservative,+Quality,mean_reverse_pearson,0.4827255034469999
+Conservative,Base,mean_cycle_score,0.9228028263023588
+Conservative,+Cycle,mean_cycle_score,0.8018520165060181
+Conservative,+Quality,mean_cycle_score,0.7967727756767999
+Conservative,Base,mean_qed,0.4780545305005198
+Conservative,+Cycle,mean_qed,0.5024597171534648
+Conservative,+Quality,mean_qed,0.5067928566369195
+Conservative,Base,mean_max_tanimoto_to_train,0.9833703870572198
+Conservative,+Cycle,mean_max_tanimoto_to_train,0.9600824946619332
+Conservative,+Quality,mean_max_tanimoto_to_train,0.9439110668557342
+Conservative,Base,novelty,0.080078125
+Conservative,+Cycle,novelty,0.14453125
+Conservative,+Quality,novelty,0.173828125

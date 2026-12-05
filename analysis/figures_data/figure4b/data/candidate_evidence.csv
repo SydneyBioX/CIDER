@@ -1,0 +1,16 @@
+candidate,reader_facing_metric,raw_value
+PSO-A2,External reversal rank,0.9666666666666668
+PSO-A2,Disease-gene correction,0.609375
+PSO-A2,Target-chemistry support,0.5600000023841858
+PSO-A2,Drug-likeness,0.8869350346285099
+PSO-A2,New to training set,True
+AML-A1,External reversal rank,0.972
+AML-A1,Disease-gene correction,0.4918032786885246
+AML-A1,Target-chemistry support,0.4310344755649566
+AML-A1,Drug-likeness,0.7802459549691525
+AML-A1,New to training set,True
+MM-C1,External reversal rank,0.992
+MM-C1,Disease-gene correction,0.6140350877192983
+MM-C1,Target-chemistry support,0.3272727131843567
+MM-C1,Drug-likeness,0.7094782580960448
+MM-C1,New to training set,False
